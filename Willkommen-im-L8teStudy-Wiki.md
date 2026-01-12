@@ -1,5 +1,3 @@
-# Willkommen im L8teStudy Wiki
-
 **L8teStudy v2.0.0** ist eine moderne, webbasierte Lernplattform für Schulklassen.
 
 Diese Wiki-Dokumentation bietet dir alle Informationen, die du brauchst, um L8teStudy zu installieren, zu konfigurieren und zu nutzen.
