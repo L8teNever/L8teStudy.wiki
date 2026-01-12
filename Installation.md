@@ -1,5 +1,3 @@
-# Installation
-
 Diese Anleitung zeigt dir, wie du L8teStudy installierst.
 
 ---
