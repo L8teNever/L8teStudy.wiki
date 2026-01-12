@@ -1,5 +1,3 @@
-# Konfiguration
-
 Diese Seite beschreibt alle Konfigurationsoptionen für L8teStudy.
 
 ---
